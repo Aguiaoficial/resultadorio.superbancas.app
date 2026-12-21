@@ -1,0 +1,390 @@
+{
+  "version": 1,
+  "loteria": "PT RIO",
+  "date": "2026-12-20",
+  "dates": [
+    "2026-12-20",
+    "2026-12-19",
+    "2026-12-18",
+    "2026-12-17",
+    "2026-12-16",
+    "2026-12-15",
+    "2026-12-14"
+  ],
+  "timezone": "America/Sao_Paulo",
+  "revision": "8d232646c594c10872d9e856742ba061f97caae8b2d4cf49f3c0db14d929c1f2",
+  "resultados": [
+    {
+      "id": "2026-12-20|16:00",
+      "date": "2026-12-20",
+      "time": "16:00",
+      "name": "PTV",
+      "prizes": [
+        {
+          "position": 1,
+          "number": "7075",
+          "group": 19,
+          "animal": "Pavão"
+        },
+        {
+          "position": 2,
+          "number": "9211",
+          "group": 3,
+          "animal": "Burro"
+        },
+        {
+          "position": 3,
+          "number": "2515",
+          "group": 4,
+          "animal": "Borboleta"
+        },
+        {
+          "position": 4,
+          "number": "1465",
+          "group": 17,
+          "animal": "Macaco"
+        },
+        {
+          "position": 5,
+          "number": "1764",
+          "group": 16,
+          "animal": "Leão"
+        },
+        {
+          "position": 6,
+          "number": "7921",
+          "group": 6,
+          "animal": "Cabra"
+        },
+        {
+          "position": 7,
+          "number": "0254",
+          "group": 14,
+          "animal": "Gato"
+        },
+        {
+          "position": 8,
+          "number": "7116",
+          "group": 4,
+          "animal": "Borboleta"
+        },
+        {
+          "position": 9,
+          "number": "5155",
+          "group": 14,
+          "animal": "Gato"
+        },
+        {
+          "position": 10,
+          "number": "2476",
+          "group": 19,
+          "animal": "Pavão"
+        }
+      ],
+      "extras": [
+        {
+          "label": "Soma",
+          "number": "2030"
+        },
+        {
+          "label": "Multiplicação",
+          "number": "167"
+        }
+      ],
+      "source": "https://www.resultadofacil.com.br/resultados-pt-rio-do-dia-2026-12-20-1ao10",
+      "updatedAt": "2026-12-20T22:49:29-03:00",
+      "datetime": "2026-12-20T16:00:00-03:00",
+      "numeros": [
+        "7075",
+        "9211",
+        "2515",
+        "1465",
+        "1764",
+        "7921",
+        "0254",
+        "7116",
+        "5155",
+        "2476"
+      ]
+    },
+    {
+      "id": "2026-12-20|14:20",
+      "date": "2026-12-20",
+      "time": "14:20",
+      "name": "PT",
+      "prizes": [
+        {
+          "position": 1,
+          "number": "6303",
+          "group": 1,
+          "animal": "Avestruz"
+        },
+        {
+          "position": 2,
+          "number": "8047",
+          "group": 12,
+          "animal": "Elefante"
+        },
+        {
+          "position": 3,
+          "number": "0789",
+          "group": 23,
+          "animal": "Urso"
+        },
+        {
+          "position": 4,
+          "number": "9532",
+          "group": 8,
+          "animal": "Camelo"
+        },
+        {
+          "position": 5,
+          "number": "8991",
+          "group": 23,
+          "animal": "Urso"
+        },
+        {
+          "position": 6,
+          "number": "6809",
+          "group": 3,
+          "animal": "Burro"
+        },
+        {
+          "position": 7,
+          "number": "3075",
+          "group": 19,
+          "animal": "Pavão"
+        },
+        {
+          "position": 8,
+          "number": "0483",
+          "group": 21,
+          "animal": "Touro"
+        },
+        {
+          "position": 9,
+          "number": "3792",
+          "group": 23,
+          "animal": "Urso"
+        },
+        {
+          "position": 10,
+          "number": "7821",
+          "group": 6,
+          "animal": "Cabra"
+        }
+      ],
+      "extras": [
+        {
+          "label": "Soma",
+          "number": "3662"
+        },
+        {
+          "label": "Multiplicação",
+          "number": "720"
+        }
+      ],
+      "source": "https://www.resultadofacil.com.br/resultados-pt-rio-do-dia-2026-12-20-1ao10",
+      "updatedAt": "2026-12-20T22:49:29-03:00",
+      "datetime": "2026-12-20T14:20:00-03:00",
+      "numeros": [
+        "6303",
+        "8047",
+        "0789",
+        "9532",
+        "8991",
+        "6809",
+        "3075",
+        "0483",
+        "3792",
+        "7821"
+      ]
+    },
+    {
+      "id": "2026-12-20|11:20",
+      "date": "2026-12-20",
+      "time": "11:20",
+      "name": "PTM",
+      "prizes": [
+        {
+          "position": 1,
+          "number": "1308",
+          "group": 2,
+          "animal": "Águia"
+        },
+        {
+          "position": 2,
+          "number": "8083",
+          "group": 21,
+          "animal": "Touro"
+        },
+        {
+          "position": 3,
+          "number": "8838",
+          "group": 10,
+          "animal": "Coelho"
+        },
+        {
+          "position": 4,
+          "number": "4771",
+          "group": 18,
+          "animal": "Porco"
+        },
+        {
+          "position": 5,
+          "number": "2203",
+          "group": 1,
+          "animal": "Avestruz"
+        },
+        {
+          "position": 6,
+          "number": "1884",
+          "group": 21,
+          "animal": "Touro"
+        },
+        {
+          "position": 7,
+          "number": "3087",
+          "group": 22,
+          "animal": "Tigre"
+        },
+        {
+          "position": 8,
+          "number": "0837",
+          "group": 10,
+          "animal": "Coelho"
+        },
+        {
+          "position": 9,
+          "number": "8381",
+          "group": 21,
+          "animal": "Touro"
+        },
+        {
+          "position": 10,
+          "number": "9392",
+          "group": 23,
+          "animal": "Urso"
+        }
+      ],
+      "extras": [
+        {
+          "label": "Soma",
+          "number": "5203"
+        },
+        {
+          "label": "Multiplicação",
+          "number": "572"
+        }
+      ],
+      "source": "https://www.resultadofacil.com.br/resultados-pt-rio-do-dia-2026-12-20-1ao10",
+      "updatedAt": "2026-12-20T22:49:29-03:00",
+      "datetime": "2026-12-20T11:20:00-03:00",
+      "numeros": [
+        "1308",
+        "8083",
+        "8838",
+        "4771",
+        "2203",
+        "1884",
+        "3087",
+        "0837",
+        "8381",
+        "9392"
+      ]
+    },
+    {
+      "id": "2026-12-20|09:20",
+      "date": "2026-12-20",
+      "time": "09:20",
+      "name": "PT",
+      "prizes": [
+        {
+          "position": 1,
+          "number": "8374",
+          "group": 19,
+          "animal": "Pavão"
+        },
+        {
+          "position": 2,
+          "number": "7509",
+          "group": 3,
+          "animal": "Burro"
+        },
+        {
+          "position": 3,
+          "number": "1823",
+          "group": 6,
+          "animal": "Cabra"
+        },
+        {
+          "position": 4,
+          "number": "0807",
+          "group": 2,
+          "animal": "Águia"
+        },
+        {
+          "position": 5,
+          "number": "7076",
+          "group": 19,
+          "animal": "Pavão"
+        },
+        {
+          "position": 6,
+          "number": "8710",
+          "group": 3,
+          "animal": "Burro"
+        },
+        {
+          "position": 7,
+          "number": "3588",
+          "group": 22,
+          "animal": "Tigre"
+        },
+        {
+          "position": 8,
+          "number": "7020",
+          "group": 5,
+          "animal": "Cachorro"
+        },
+        {
+          "position": 9,
+          "number": "4937",
+          "group": 10,
+          "animal": "Coelho"
+        },
+        {
+          "position": 10,
+          "number": "9844",
+          "group": 11,
+          "animal": "Cavalo"
+        }
+      ],
+      "extras": [
+        {
+          "label": "Soma",
+          "number": "5589"
+        },
+        {
+          "label": "Multiplicação",
+          "number": "880"
+        }
+      ],
+      "source": "https://www.resultadofacil.com.br/resultados-pt-rio-do-dia-2026-12-20-1ao10",
+      "updatedAt": "2026-12-20T22:49:29-03:00",
+      "datetime": "2026-12-20T09:20:00-03:00",
+      "numeros": [
+        "8374",
+        "7509",
+        "1823",
+        "0807",
+        "7076",
+        "8710",
+        "3588",
+        "7020",
+        "4937",
+        "9844"
+      ]
+    }
+  ]
+}
