@@ -12,8 +12,101 @@
     "2026-12-15"
   ],
   "timezone": "America/Sao_Paulo",
-  "revision": "5024b51f6fc66fb805a281572055daf5c701d548a73ec8cdd4ab8d32e374de28",
+  "revision": "d34feb3bcfdfb98e93ffafcbc409b2fb5ed99622d7213c74de4182699b8d2dfb",
   "resultados": [
+    {
+      "id": "2026-12-21|18:20",
+      "date": "2026-12-21",
+      "time": "18:20",
+      "name": "PTN",
+      "prizes": [
+        {
+          "position": 1,
+          "number": "8680",
+          "group": 20,
+          "animal": "Peru"
+        },
+        {
+          "position": 2,
+          "number": "4932",
+          "group": 8,
+          "animal": "Camelo"
+        },
+        {
+          "position": 3,
+          "number": "7848",
+          "group": 12,
+          "animal": "Elefante"
+        },
+        {
+          "position": 4,
+          "number": "5897",
+          "group": 25,
+          "animal": "Vaca"
+        },
+        {
+          "position": 5,
+          "number": "0473",
+          "group": 19,
+          "animal": "Pavão"
+        },
+        {
+          "position": 6,
+          "number": "8475",
+          "group": 19,
+          "animal": "Pavão"
+        },
+        {
+          "position": 7,
+          "number": "6988",
+          "group": 22,
+          "animal": "Tigre"
+        },
+        {
+          "position": 8,
+          "number": "8349",
+          "group": 13,
+          "animal": "Galo"
+        },
+        {
+          "position": 9,
+          "number": "0287",
+          "group": 22,
+          "animal": "Tigre"
+        },
+        {
+          "position": 10,
+          "number": "1929",
+          "group": 8,
+          "animal": "Camelo"
+        }
+      ],
+      "extras": [
+        {
+          "label": "Soma",
+          "number": "7830"
+        },
+        {
+          "label": "Multiplicação",
+          "number": "809"
+        }
+      ],
+      "source": "https://www.resultadofacil.com.br/resultados-pt-rio-do-dia-2026-12-21-1ao10",
+      "updatedAt": "2026-12-21T18:26:59-03:00",
+      "datetime": "2026-12-21T18:20:00-03:00",
+      "numeros": [
+        "8680",
+        "4932",
+        "7848",
+        "5897",
+        "0473",
+        "8475",
+        "6988",
+        "8349",
+        "0287",
+        "1929"
+      ]
+    },
     {
       "id": "2026-12-21|16:00",
       "date": "2026-12-21",
