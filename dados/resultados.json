@@ -12,8 +12,101 @@
     "2026-12-15"
   ],
   "timezone": "America/Sao_Paulo",
-  "revision": "d34feb3bcfdfb98e93ffafcbc409b2fb5ed99622d7213c74de4182699b8d2dfb",
+  "revision": "dbbf3960de363e74dfa83dac34100e931d0b09a8a490428b6dd955c9abcc28f3",
   "resultados": [
+    {
+      "id": "2026-12-21|21:20",
+      "date": "2026-12-21",
+      "time": "21:20",
+      "name": "CORUJA",
+      "prizes": [
+        {
+          "position": 1,
+          "number": "5976",
+          "group": 19,
+          "animal": "Pavão"
+        },
+        {
+          "position": 2,
+          "number": "5114",
+          "group": 4,
+          "animal": "Borboleta"
+        },
+        {
+          "position": 3,
+          "number": "0782",
+          "group": 21,
+          "animal": "Touro"
+        },
+        {
+          "position": 4,
+          "number": "5668",
+          "group": 17,
+          "animal": "Macaco"
+        },
+        {
+          "position": 5,
+          "number": "1687",
+          "group": 22,
+          "animal": "Tigre"
+        },
+        {
+          "position": 6,
+          "number": "5505",
+          "group": 2,
+          "animal": "Águia"
+        },
+        {
+          "position": 7,
+          "number": "9176",
+          "group": 19,
+          "animal": "Pavão"
+        },
+        {
+          "position": 8,
+          "number": "7186",
+          "group": 22,
+          "animal": "Tigre"
+        },
+        {
+          "position": 9,
+          "number": "6428",
+          "group": 7,
+          "animal": "Carneiro"
+        },
+        {
+          "position": 10,
+          "number": "7522",
+          "group": 6,
+          "animal": "Cabra"
+        }
+      ],
+      "extras": [
+        {
+          "label": "Soma",
+          "number": "9227"
+        },
+        {
+          "label": "Multiplicação",
+          "number": "561"
+        }
+      ],
+      "source": "https://www.resultadofacil.com.br/resultados-pt-rio-do-dia-2026-12-21-1ao10",
+      "updatedAt": "2026-12-21T21:41:58-03:00",
+      "datetime": "2026-12-21T21:20:00-03:00",
+      "numeros": [
+        "5976",
+        "5114",
+        "0782",
+        "5668",
+        "1687",
+        "5505",
+        "9176",
+        "7186",
+        "6428",
+        "7522"
+      ]
+    },
     {
       "id": "2026-12-21|18:20",
       "date": "2026-12-21",
