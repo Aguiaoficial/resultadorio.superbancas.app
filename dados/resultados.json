@@ -12,8 +12,92 @@
     "2026-12-16"
   ],
   "timezone": "America/Sao_Paulo",
-  "revision": "400678a23a2f52b5ab9671fbeda9982b82bca9a2df4d4d5994b9d58125af4872",
+  "revision": "d890d63f4700cb3d40f76a8a033cd8de8cb09ceaad2b2258ceb15f1aed303f8a",
   "resultados": [
+    {
+      "id": "2026-12-22|18:20",
+      "date": "2026-12-22",
+      "time": "18:20",
+      "name": "PTN",
+      "prizes": [
+        {
+          "position": 1,
+          "number": "3962",
+          "group": 16,
+          "animal": "Leão"
+        },
+        {
+          "position": 2,
+          "number": "7752",
+          "group": 13,
+          "animal": "Galo"
+        },
+        {
+          "position": 3,
+          "number": "6272",
+          "group": 18,
+          "animal": "Porco"
+        },
+        {
+          "position": 4,
+          "number": "3355",
+          "group": 14,
+          "animal": "Gato"
+        },
+        {
+          "position": 5,
+          "number": "6048",
+          "group": 12,
+          "animal": "Elefante"
+        },
+        {
+          "position": 6,
+          "number": "3763",
+          "group": 16,
+          "animal": "Leão"
+        },
+        {
+          "position": 7,
+          "number": "9723",
+          "group": 6,
+          "animal": "Cabra"
+        },
+        {
+          "position": 8,
+          "number": "6575",
+          "group": 19,
+          "animal": "Pavão"
+        },
+        {
+          "position": 9,
+          "number": "2225",
+          "group": 7,
+          "animal": "Carneiro"
+        },
+        {
+          "position": 10,
+          "number": "9675",
+          "group": 19,
+          "animal": "Pavão"
+        }
+      ],
+      "extras": [],
+      "source": "https://www.resultadofacil.com.br/resultados-pt-rio-do-dia-2026-12-22-1ao10",
+      "updatedAt": "2026-12-22T18:27:00-03:00",
+      "datetime": "2026-12-22T18:20:00-03:00",
+      "numeros": [
+        "3962",
+        "7752",
+        "6272",
+        "3355",
+        "6048",
+        "3763",
+        "9723",
+        "6575",
+        "2225",
+        "9675"
+      ]
+    },
     {
       "id": "2026-12-22|16:00",
       "date": "2026-12-22",
