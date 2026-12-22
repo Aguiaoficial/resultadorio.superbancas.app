@@ -12,8 +12,101 @@
     "2026-12-16"
   ],
   "timezone": "America/Sao_Paulo",
-  "revision": "e2f93273e8bf820e92fabd32e08597e8617ca92b42b4f3cf99cc9200b655586d",
+  "revision": "7d94822e803b8be258ccafc7bc6381b52c19ffac719db2b5b2ba28fca639e148",
   "resultados": [
+    {
+      "id": "2026-12-22|09:20",
+      "date": "2026-12-22",
+      "time": "09:20",
+      "name": "PT",
+      "prizes": [
+        {
+          "position": 1,
+          "number": "2309",
+          "group": 3,
+          "animal": "Burro"
+        },
+        {
+          "position": 2,
+          "number": "9028",
+          "group": 7,
+          "animal": "Carneiro"
+        },
+        {
+          "position": 3,
+          "number": "0399",
+          "group": 25,
+          "animal": "Vaca"
+        },
+        {
+          "position": 4,
+          "number": "6554",
+          "group": 14,
+          "animal": "Gato"
+        },
+        {
+          "position": 5,
+          "number": "2595",
+          "group": 24,
+          "animal": "Veado"
+        },
+        {
+          "position": 6,
+          "number": "2906",
+          "group": 2,
+          "animal": "Águia"
+        },
+        {
+          "position": 7,
+          "number": "3035",
+          "group": 9,
+          "animal": "Cobra"
+        },
+        {
+          "position": 8,
+          "number": "0295",
+          "group": 24,
+          "animal": "Veado"
+        },
+        {
+          "position": 9,
+          "number": "9894",
+          "group": 24,
+          "animal": "Veado"
+        },
+        {
+          "position": 10,
+          "number": "7015",
+          "group": 4,
+          "animal": "Borboleta"
+        }
+      ],
+      "extras": [
+        {
+          "label": "Soma",
+          "number": "0885"
+        },
+        {
+          "label": "Multiplicação",
+          "number": "845"
+        }
+      ],
+      "source": "https://www.resultadofacil.com.br/resultados-pt-rio-do-dia-2026-12-22-1ao10",
+      "updatedAt": "2026-12-22T09:27:00-03:00",
+      "datetime": "2026-12-22T09:20:00-03:00",
+      "numeros": [
+        "2309",
+        "9028",
+        "0399",
+        "6554",
+        "2595",
+        "2906",
+        "3035",
+        "0295",
+        "9894",
+        "7015"
+      ]
+    },
     {
       "id": "2026-12-21|21:20",
       "date": "2026-12-21",
