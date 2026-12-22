@@ -12,7 +12,7 @@
     "2026-12-16"
   ],
   "timezone": "America/Sao_Paulo",
-  "revision": "d890d63f4700cb3d40f76a8a033cd8de8cb09ceaad2b2258ceb15f1aed303f8a",
+  "revision": "3b3ca6135bf83fb548a12ae689082976c045d23f3d1d8c0e37829ff2250f0869",
   "resultados": [
     {
       "id": "2026-12-22|18:20",
@@ -81,9 +81,18 @@
           "animal": "Pavão"
         }
       ],
-      "extras": [],
+      "extras": [
+        {
+          "label": "Soma",
+          "number": "7389"
+        },
+        {
+          "label": "Multiplicação",
+          "number": "713"
+        }
+      ],
       "source": "https://www.resultadofacil.com.br/resultados-pt-rio-do-dia-2026-12-22-1ao10",
-      "updatedAt": "2026-12-22T18:27:00-03:00",
+      "updatedAt": "2026-12-22T18:31:59-03:00",
       "datetime": "2026-12-22T18:20:00-03:00",
       "numeros": [
         "3962",
