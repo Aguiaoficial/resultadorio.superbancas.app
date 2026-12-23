@@ -12,7 +12,7 @@
     "2026-12-17"
   ],
   "timezone": "America/Sao_Paulo",
-  "revision": "1745987c9e779fd5115c1be81897054ad878794146daa2652eba631152be762e",
+  "revision": "807bca28916801bab583416afdb8eba2abdd5c2ba30c5039724e83c4c23e658b",
   "resultados": [
     {
       "id": "2026-12-23|11:20",
@@ -49,6 +49,36 @@
           "number": "1240",
           "group": 10,
           "animal": "Coelho"
+        },
+        {
+          "position": 6,
+          "number": "7540",
+          "group": 10,
+          "animal": "Coelho"
+        },
+        {
+          "position": 7,
+          "number": "3092",
+          "group": 23,
+          "animal": "Urso"
+        },
+        {
+          "position": 8,
+          "number": "6496",
+          "group": 24,
+          "animal": "Veado"
+        },
+        {
+          "position": 9,
+          "number": "2266",
+          "group": 17,
+          "animal": "Macaco"
+        },
+        {
+          "position": 10,
+          "number": "8300",
+          "group": 25,
+          "animal": "Vaca"
         }
       ],
       "extras": [
@@ -61,15 +91,20 @@
           "number": "119"
         }
       ],
-      "source": "https://www.resultadofacil.com.br/resultados-pt-rio-do-dia-2026-12-23",
-      "updatedAt": "2026-12-23T11:27:00-03:00",
+      "source": "https://www.resultadofacil.com.br/resultados-pt-rio-do-dia-2026-12-23-1ao10",
+      "updatedAt": "2026-12-23T11:31:58-03:00",
       "datetime": "2026-12-23T11:20:00-03:00",
       "numeros": [
         "7362",
         "5042",
         "4996",
         "0266",
-        "1240"
+        "1240",
+        "7540",
+        "3092",
+        "6496",
+        "2266",
+        "8300"
       ]
     },
     {
