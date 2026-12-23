@@ -12,8 +12,66 @@
     "2026-12-17"
   ],
   "timezone": "America/Sao_Paulo",
-  "revision": "d55c64f4e8e8887221d769fa6e5b9aeff7dc90ff7acfea63312e3e98c556f35e",
+  "revision": "1745987c9e779fd5115c1be81897054ad878794146daa2652eba631152be762e",
   "resultados": [
+    {
+      "id": "2026-12-23|11:20",
+      "date": "2026-12-23",
+      "time": "11:20",
+      "name": "PTM",
+      "prizes": [
+        {
+          "position": 1,
+          "number": "7362",
+          "group": 16,
+          "animal": "Leão"
+        },
+        {
+          "position": 2,
+          "number": "5042",
+          "group": 11,
+          "animal": "Cavalo"
+        },
+        {
+          "position": 3,
+          "number": "4996",
+          "group": 24,
+          "animal": "Veado"
+        },
+        {
+          "position": 4,
+          "number": "0266",
+          "group": 17,
+          "animal": "Macaco"
+        },
+        {
+          "position": 5,
+          "number": "1240",
+          "group": 10,
+          "animal": "Coelho"
+        }
+      ],
+      "extras": [
+        {
+          "label": "Soma",
+          "number": "8906"
+        },
+        {
+          "label": "Multiplicação",
+          "number": "119"
+        }
+      ],
+      "source": "https://www.resultadofacil.com.br/resultados-pt-rio-do-dia-2026-12-23",
+      "updatedAt": "2026-12-23T11:27:00-03:00",
+      "datetime": "2026-12-23T11:20:00-03:00",
+      "numeros": [
+        "7362",
+        "5042",
+        "4996",
+        "0266",
+        "1240"
+      ]
+    },
     {
       "id": "2026-12-23|09:20",
       "date": "2026-12-23",
