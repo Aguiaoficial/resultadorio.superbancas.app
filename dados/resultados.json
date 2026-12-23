@@ -12,7 +12,7 @@
     "2026-12-17"
   ],
   "timezone": "America/Sao_Paulo",
-  "revision": "9bcb42c69271db2de903c9bc36f0b880479eecaa2215f331761a4d11ec7807cc",
+  "revision": "d55c64f4e8e8887221d769fa6e5b9aeff7dc90ff7acfea63312e3e98c556f35e",
   "resultados": [
     {
       "id": "2026-12-23|09:20",
@@ -81,9 +81,18 @@
           "animal": "Burro"
         }
       ],
-      "extras": [],
+      "extras": [
+        {
+          "label": "Soma",
+          "number": "5516"
+        },
+        {
+          "label": "Multiplicação",
+          "number": "982"
+        }
+      ],
       "source": "https://www.resultadofacil.com.br/resultados-pt-rio-do-dia-2026-12-23-1ao10",
-      "updatedAt": "2026-12-23T11:01:58-03:00",
+      "updatedAt": "2026-12-23T11:06:59-03:00",
       "datetime": "2026-12-23T09:20:00-03:00",
       "numeros": [
         "5065",
