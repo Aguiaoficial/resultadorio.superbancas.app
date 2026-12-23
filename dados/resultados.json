@@ -12,8 +12,92 @@
     "2026-12-17"
   ],
   "timezone": "America/Sao_Paulo",
-  "revision": "a849e24cabacaf8a4ad6ddb9b1ad9ee69750b2c993ccc75e9b77fcf180adc11c",
+  "revision": "dbdac102117801fb119a20861a5eac9bb0d28eb9ba2cfddb9fb302ae394651be",
   "resultados": [
+    {
+      "id": "2026-12-23|09:20",
+      "date": "2026-12-23",
+      "time": "09:20",
+      "name": "PT",
+      "prizes": [
+        {
+          "position": 1,
+          "number": "5065",
+          "group": 17,
+          "animal": "Macaco"
+        },
+        {
+          "position": 2,
+          "number": "0194",
+          "group": 24,
+          "animal": "Veado"
+        },
+        {
+          "position": 3,
+          "number": "2483",
+          "group": 21,
+          "animal": "Touro"
+        },
+        {
+          "position": 4,
+          "number": "6649",
+          "group": 13,
+          "animal": "Galo"
+        },
+        {
+          "position": 5,
+          "number": "1125",
+          "group": 7,
+          "animal": "Carneiro"
+        },
+        {
+          "position": 6,
+          "number": "5026",
+          "group": 7,
+          "animal": "Carneiro"
+        },
+        {
+          "position": 7,
+          "number": "0146",
+          "group": 12,
+          "animal": "Elefante"
+        },
+        {
+          "position": 8,
+          "number": "6984",
+          "group": 21,
+          "animal": "Touro"
+        },
+        {
+          "position": 9,
+          "number": "5439",
+          "group": 10,
+          "animal": "Coelho"
+        },
+        {
+          "position": 10,
+          "number": "3111",
+          "group": 3,
+          "animal": "Burro"
+        }
+      ],
+      "extras": [],
+      "source": "https://www.resultadofacil.com.br/resultados-pt-rio-do-dia-2026-12-23-1ao10",
+      "updatedAt": "2026-12-23T09:26:58-03:00",
+      "datetime": "2026-12-23T09:20:00-03:00",
+      "numeros": [
+        "5065",
+        "0194",
+        "2483",
+        "6649",
+        "1125",
+        "5026",
+        "0146",
+        "6984",
+        "5439",
+        "3111"
+      ]
+    },
     {
       "id": "2026-12-22|21:20",
       "date": "2026-12-22",
