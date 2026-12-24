@@ -12,7 +12,7 @@
     "2026-12-18"
   ],
   "timezone": "America/Sao_Paulo",
-  "revision": "ae5456e05a0c8643722daa12e3f40ffaaccc075569f18ee294e6d4c5b743656d",
+  "revision": "12f928ff68f0a9bbca8bf47ab741de3985595c76f5e12d86a336a2a8970fce83",
   "resultados": [
     {
       "id": "2026-12-24|16:00",
@@ -46,7 +46,7 @@
         },
         {
           "position": 5,
-          "number": "5261",
+          "number": "2261",
           "group": 16,
           "animal": "Leão"
         },
@@ -76,7 +76,7 @@
         },
         {
           "position": 10,
-          "number": "3701",
+          "number": "0701",
           "group": 1,
           "animal": "Avestruz"
         }
@@ -84,7 +84,7 @@
       "extras": [
         {
           "label": "Soma",
-          "number": "6088"
+          "number": "3088"
         },
         {
           "label": "Multiplicação",
@@ -92,19 +92,19 @@
         }
       ],
       "source": "https://www.resultadofacil.com.br/resultados-pt-rio-do-dia-2026-12-24-1ao10",
-      "updatedAt": "2026-12-24T16:31:58-03:00",
+      "updatedAt": "2026-12-24T16:35:20-03:00",
       "datetime": "2026-12-24T16:00:00-03:00",
       "numeros": [
         "5858",
         "2507",
         "3277",
         "9185",
-        "5261",
+        "2261",
         "5239",
         "8521",
         "5078",
         "8775",
-        "3701"
+        "0701"
       ]
     },
     {
