@@ -12,8 +12,101 @@
     "2026-12-17"
   ],
   "timezone": "America/Sao_Paulo",
-  "revision": "3934bfd01f4b6c496b1133838abd201f2e683969b480b9940f35fddf928aa8d4",
+  "revision": "bd10862f0cbe07db0dccf052c4b38c21a043ac0ff2a6a4b0f3722a0cb2e2923b",
   "resultados": [
+    {
+      "id": "2026-12-23|21:20",
+      "date": "2026-12-23",
+      "time": "21:20",
+      "name": "CORUJA",
+      "prizes": [
+        {
+          "position": 1,
+          "number": "1238",
+          "group": 10,
+          "animal": "Coelho"
+        },
+        {
+          "position": 2,
+          "number": "9361",
+          "group": 16,
+          "animal": "Leão"
+        },
+        {
+          "position": 3,
+          "number": "5006",
+          "group": 2,
+          "animal": "Águia"
+        },
+        {
+          "position": 4,
+          "number": "2554",
+          "group": 14,
+          "animal": "Gato"
+        },
+        {
+          "position": 5,
+          "number": "6358",
+          "group": 15,
+          "animal": "Jacaré"
+        },
+        {
+          "position": 6,
+          "number": "1952",
+          "group": 13,
+          "animal": "Galo"
+        },
+        {
+          "position": 7,
+          "number": "2305",
+          "group": 2,
+          "animal": "Águia"
+        },
+        {
+          "position": 8,
+          "number": "3605",
+          "group": 2,
+          "animal": "Águia"
+        },
+        {
+          "position": 9,
+          "number": "8164",
+          "group": 16,
+          "animal": "Leão"
+        },
+        {
+          "position": 10,
+          "number": "0543",
+          "group": 11,
+          "animal": "Cavalo"
+        }
+      ],
+      "extras": [
+        {
+          "label": "Soma",
+          "number": "4517"
+        },
+        {
+          "label": "Multiplicação",
+          "number": "588"
+        }
+      ],
+      "source": "https://www.resultadofacil.com.br/resultados-pt-rio-do-dia-2026-12-23-1ao10",
+      "updatedAt": "2026-12-23T21:41:59-03:00",
+      "datetime": "2026-12-23T21:20:00-03:00",
+      "numeros": [
+        "1238",
+        "9361",
+        "5006",
+        "2554",
+        "6358",
+        "1952",
+        "2305",
+        "3605",
+        "8164",
+        "0543"
+      ]
+    },
     {
       "id": "2026-12-23|16:00",
       "date": "2026-12-23",
