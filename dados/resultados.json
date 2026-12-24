@@ -12,8 +12,101 @@
     "2026-12-18"
   ],
   "timezone": "America/Sao_Paulo",
-  "revision": "55021c33b226d6d5b0a04b3947dda876e46927cfc7c382a5954151ff3b880194",
+  "revision": "bdcd61b0ad6cd8c23916e8a7255dc7c92da87f77e503bd72cf65002387fa2d6e",
   "resultados": [
+    {
+      "id": "2026-12-24|14:20",
+      "date": "2026-12-24",
+      "time": "14:20",
+      "name": "PT",
+      "prizes": [
+        {
+          "position": 1,
+          "number": "3700",
+          "group": 25,
+          "animal": "Vaca"
+        },
+        {
+          "position": 2,
+          "number": "3206",
+          "group": 2,
+          "animal": "Águia"
+        },
+        {
+          "position": 3,
+          "number": "7494",
+          "group": 24,
+          "animal": "Veado"
+        },
+        {
+          "position": 4,
+          "number": "8329",
+          "group": 8,
+          "animal": "Camelo"
+        },
+        {
+          "position": 5,
+          "number": "6571",
+          "group": 18,
+          "animal": "Porco"
+        },
+        {
+          "position": 6,
+          "number": "3378",
+          "group": 20,
+          "animal": "Peru"
+        },
+        {
+          "position": 7,
+          "number": "7243",
+          "group": 11,
+          "animal": "Cavalo"
+        },
+        {
+          "position": 8,
+          "number": "0092",
+          "group": 23,
+          "animal": "Urso"
+        },
+        {
+          "position": 9,
+          "number": "0649",
+          "group": 13,
+          "animal": "Galo"
+        },
+        {
+          "position": 10,
+          "number": "0662",
+          "group": 16,
+          "animal": "Leão"
+        }
+      ],
+      "extras": [
+        {
+          "label": "Soma",
+          "number": "9300"
+        },
+        {
+          "label": "Multiplicação",
+          "number": "862"
+        }
+      ],
+      "source": "https://www.resultadofacil.com.br/resultados-pt-rio-do-dia-2026-12-24-1ao10",
+      "updatedAt": "2026-12-24T14:32:01-03:00",
+      "datetime": "2026-12-24T14:20:00-03:00",
+      "numeros": [
+        "3700",
+        "3206",
+        "7494",
+        "8329",
+        "6571",
+        "3378",
+        "7243",
+        "0092",
+        "0649",
+        "0662"
+      ]
+    },
     {
       "id": "2026-12-24|11:20",
       "date": "2026-12-24",
