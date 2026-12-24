@@ -12,7 +12,7 @@
     "2026-12-18"
   ],
   "timezone": "America/Sao_Paulo",
-  "revision": "fba965ed6adbae8743204bdfbf91da40fed80353160f054f4561a8cc07d18102",
+  "revision": "4fc6195763982467330e20483b9914fa908b9198c1746fea195b3cd4ca6ec68b",
   "resultados": [
     {
       "id": "2026-12-24|16:00",
@@ -81,9 +81,18 @@
           "animal": "Avestruz"
         }
       ],
-      "extras": [],
+      "extras": [
+        {
+          "label": "Soma",
+          "number": "3088"
+        },
+        {
+          "label": "Multiplicação",
+          "number": "686"
+        }
+      ],
       "source": "https://www.resultadofacil.com.br/resultados-pt-rio-do-dia-2026-12-24-1ao10",
-      "updatedAt": "2026-12-24T17:01:58-03:00",
+      "updatedAt": "2026-12-24T17:11:57-03:00",
       "datetime": "2026-12-24T16:00:00-03:00",
       "numeros": [
         "5858",
