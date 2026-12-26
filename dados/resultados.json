@@ -12,8 +12,66 @@
     "2026-12-20"
   ],
   "timezone": "America/Sao_Paulo",
-  "revision": "02f741ceca957652b75e442c81c0311f58b9eec01eaf7bfd26b0a83b35934c61",
+  "revision": "9bbc9be6cb60a88f3bf237c2dda9b25efd92b1d0cc695e7a7f2b2550cb6cbd99",
   "resultados": [
+    {
+      "id": "2026-12-26|19:30",
+      "date": "2026-12-26",
+      "time": "19:30",
+      "name": "PTN",
+      "prizes": [
+        {
+          "position": 1,
+          "number": "3519",
+          "group": 5,
+          "animal": "Cachorro"
+        },
+        {
+          "position": 2,
+          "number": "9302",
+          "group": 1,
+          "animal": "Avestruz"
+        },
+        {
+          "position": 3,
+          "number": "6666",
+          "group": 17,
+          "animal": "Macaco"
+        },
+        {
+          "position": 4,
+          "number": "0962",
+          "group": 16,
+          "animal": "Leão"
+        },
+        {
+          "position": 5,
+          "number": "3906",
+          "group": 2,
+          "animal": "Águia"
+        }
+      ],
+      "extras": [
+        {
+          "label": "Soma",
+          "number": "4355"
+        },
+        {
+          "label": "Multiplicação",
+          "number": "733"
+        }
+      ],
+      "source": "https://www.resultadofacil.com.br/resultados-pt-rio-do-dia-2026-12-26",
+      "updatedAt": "2026-12-26T19:36:58-03:00",
+      "datetime": "2026-12-26T19:30:00-03:00",
+      "numeros": [
+        "3519",
+        "9302",
+        "6666",
+        "0962",
+        "3906"
+      ]
+    },
     {
       "id": "2026-12-26|16:00",
       "date": "2026-12-26",
