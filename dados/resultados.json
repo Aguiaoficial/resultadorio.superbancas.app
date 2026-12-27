@@ -12,8 +12,101 @@
     "2026-12-21"
   ],
   "timezone": "America/Sao_Paulo",
-  "revision": "e27d56c131b6298aaa7d2bff2bdce5534d1831761bbb36ad736197825b9d502d",
+  "revision": "0e90a9ae5744f590b0cff595a43bed9f950ec3592b8c2c35bece3465171e2725",
   "resultados": [
+    {
+      "id": "2026-12-27|14:20",
+      "date": "2026-12-27",
+      "time": "14:20",
+      "name": "PT",
+      "prizes": [
+        {
+          "position": 1,
+          "number": "1077",
+          "group": 20,
+          "animal": "Peru"
+        },
+        {
+          "position": 2,
+          "number": "5312",
+          "group": 3,
+          "animal": "Burro"
+        },
+        {
+          "position": 3,
+          "number": "1249",
+          "group": 13,
+          "animal": "Galo"
+        },
+        {
+          "position": 4,
+          "number": "7809",
+          "group": 3,
+          "animal": "Burro"
+        },
+        {
+          "position": 5,
+          "number": "4738",
+          "group": 10,
+          "animal": "Coelho"
+        },
+        {
+          "position": 6,
+          "number": "1517",
+          "group": 5,
+          "animal": "Cachorro"
+        },
+        {
+          "position": 7,
+          "number": "0328",
+          "group": 7,
+          "animal": "Carneiro"
+        },
+        {
+          "position": 8,
+          "number": "7140",
+          "group": 10,
+          "animal": "Coelho"
+        },
+        {
+          "position": 9,
+          "number": "7299",
+          "group": 25,
+          "animal": "Vaca"
+        },
+        {
+          "position": 10,
+          "number": "6469",
+          "group": 18,
+          "animal": "Porco"
+        }
+      ],
+      "extras": [
+        {
+          "label": "Soma",
+          "number": "0185"
+        },
+        {
+          "label": "Multiplicação",
+          "number": "721"
+        }
+      ],
+      "source": "https://www.resultadofacil.com.br/resultados-pt-rio-do-dia-2026-12-27-1ao10",
+      "updatedAt": "2026-12-27T14:31:58-03:00",
+      "datetime": "2026-12-27T14:20:00-03:00",
+      "numeros": [
+        "1077",
+        "5312",
+        "1249",
+        "7809",
+        "4738",
+        "1517",
+        "0328",
+        "7140",
+        "7299",
+        "6469"
+      ]
+    },
     {
       "id": "2026-12-27|11:20",
       "date": "2026-12-27",
