@@ -12,8 +12,92 @@
     "2026-12-22"
   ],
   "timezone": "America/Sao_Paulo",
-  "revision": "20c735fecee0de72c7e59bd3044ba8989920f644ae6188f971e2b6c5cb536ec3",
+  "revision": "4f6ffaab361e41ff68ceaa7e132e5d8eda0810c667f9d535aeb04aa87e7ae217",
   "resultados": [
+    {
+      "id": "2026-12-28|16:00",
+      "date": "2026-12-28",
+      "time": "16:00",
+      "name": "PTV",
+      "prizes": [
+        {
+          "position": 1,
+          "number": "7618",
+          "group": 5,
+          "animal": "Cachorro"
+        },
+        {
+          "position": 2,
+          "number": "4870",
+          "group": 18,
+          "animal": "Porco"
+        },
+        {
+          "position": 3,
+          "number": "0263",
+          "group": 16,
+          "animal": "Leão"
+        },
+        {
+          "position": 4,
+          "number": "8731",
+          "group": 8,
+          "animal": "Camelo"
+        },
+        {
+          "position": 5,
+          "number": "3152",
+          "group": 13,
+          "animal": "Galo"
+        },
+        {
+          "position": 6,
+          "number": "7408",
+          "group": 2,
+          "animal": "Águia"
+        },
+        {
+          "position": 7,
+          "number": "6827",
+          "group": 7,
+          "animal": "Carneiro"
+        },
+        {
+          "position": 8,
+          "number": "1763",
+          "group": 16,
+          "animal": "Leão"
+        },
+        {
+          "position": 9,
+          "number": "8031",
+          "group": 8,
+          "animal": "Camelo"
+        },
+        {
+          "position": 10,
+          "number": "8663",
+          "group": 16,
+          "animal": "Leão"
+        }
+      ],
+      "extras": [],
+      "source": "https://www.resultadofacil.com.br/resultados-pt-rio-do-dia-2026-12-28-1ao10",
+      "updatedAt": "2026-12-28T16:27:00-03:00",
+      "datetime": "2026-12-28T16:00:00-03:00",
+      "numeros": [
+        "7618",
+        "4870",
+        "0263",
+        "8731",
+        "3152",
+        "7408",
+        "6827",
+        "1763",
+        "8031",
+        "8663"
+      ]
+    },
     {
       "id": "2026-12-28|14:20",
       "date": "2026-12-28",
