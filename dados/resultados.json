@@ -12,8 +12,66 @@
     "2026-12-22"
   ],
   "timezone": "America/Sao_Paulo",
-  "revision": "e3095c12b63ae951e43659c0352803c6052cbdcd91df84d5a408b7f7e01cfcc4",
+  "revision": "58f6622be718326338fbb2d0110b383d618193dad914fd7625d440b5f2266a6d",
   "resultados": [
+    {
+      "id": "2026-12-28|14:20",
+      "date": "2026-12-28",
+      "time": "14:20",
+      "name": "PT",
+      "prizes": [
+        {
+          "position": 1,
+          "number": "2150",
+          "group": 13,
+          "animal": "Galo"
+        },
+        {
+          "position": 2,
+          "number": "1602",
+          "group": 1,
+          "animal": "Avestruz"
+        },
+        {
+          "position": 3,
+          "number": "2118",
+          "group": 5,
+          "animal": "Cachorro"
+        },
+        {
+          "position": 4,
+          "number": "7425",
+          "group": 7,
+          "animal": "Carneiro"
+        },
+        {
+          "position": 5,
+          "number": "2362",
+          "group": 16,
+          "animal": "Leão"
+        }
+      ],
+      "extras": [
+        {
+          "label": "Soma",
+          "number": "5657"
+        },
+        {
+          "label": "Multiplicação",
+          "number": "444"
+        }
+      ],
+      "source": "https://www.resultadofacil.com.br/resultados-pt-rio-do-dia-2026-12-28",
+      "updatedAt": "2026-12-28T14:31:58-03:00",
+      "datetime": "2026-12-28T14:20:00-03:00",
+      "numeros": [
+        "2150",
+        "1602",
+        "2118",
+        "7425",
+        "2362"
+      ]
+    },
     {
       "id": "2026-12-28|11:20",
       "date": "2026-12-28",
