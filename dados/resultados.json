@@ -12,7 +12,7 @@
     "2026-12-22"
   ],
   "timezone": "America/Sao_Paulo",
-  "revision": "261d392708378043a651cdd2b9df5ec21edc8cf76cb7661d6799e0a9afeddbdf",
+  "revision": "6da3b9b316241fb2afa3d2412d3f021893a4beef3a26e8aaf15838729098b0d3",
   "resultados": [
     {
       "id": "2026-12-28|16:00",
@@ -81,18 +81,9 @@
           "animal": "Leão"
         }
       ],
-      "extras": [
-        {
-          "label": "Soma",
-          "number": "4634"
-        },
-        {
-          "label": "Multiplicação",
-          "number": "099"
-        }
-      ],
+      "extras": [],
       "source": "https://www.resultadofacil.com.br/resultados-pt-rio-do-dia-2026-12-28-1ao10",
-      "updatedAt": "2026-12-28T17:31:59-03:00",
+      "updatedAt": "2026-12-28T17:35:18-03:00",
       "datetime": "2026-12-28T16:00:00-03:00",
       "numeros": [
         "7618",
