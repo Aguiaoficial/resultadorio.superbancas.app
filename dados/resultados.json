@@ -12,8 +12,101 @@
     "2026-12-23"
   ],
   "timezone": "America/Sao_Paulo",
-  "revision": "9651e1222e9d55c22b1eca0a44d0ee669fafa92d427530670daa825ec5884f63",
+  "revision": "fcb13b285b72fdfc149da9b5e10db13c1025b5fcafc1a9d70d4b771f06ba2a48",
   "resultados": [
+    {
+      "id": "2026-12-29|16:00",
+      "date": "2026-12-29",
+      "time": "16:00",
+      "name": "PTV",
+      "prizes": [
+        {
+          "position": 1,
+          "number": "6075",
+          "group": 19,
+          "animal": "Pavão"
+        },
+        {
+          "position": 2,
+          "number": "4601",
+          "group": 1,
+          "animal": "Avestruz"
+        },
+        {
+          "position": 3,
+          "number": "4342",
+          "group": 11,
+          "animal": "Cavalo"
+        },
+        {
+          "position": 4,
+          "number": "5865",
+          "group": 17,
+          "animal": "Macaco"
+        },
+        {
+          "position": 5,
+          "number": "8890",
+          "group": 23,
+          "animal": "Urso"
+        },
+        {
+          "position": 6,
+          "number": "6445",
+          "group": 12,
+          "animal": "Elefante"
+        },
+        {
+          "position": 7,
+          "number": "0638",
+          "group": 10,
+          "animal": "Coelho"
+        },
+        {
+          "position": 8,
+          "number": "7046",
+          "group": 12,
+          "animal": "Elefante"
+        },
+        {
+          "position": 9,
+          "number": "5125",
+          "group": 7,
+          "animal": "Carneiro"
+        },
+        {
+          "position": 10,
+          "number": "9027",
+          "group": 7,
+          "animal": "Carneiro"
+        }
+      ],
+      "extras": [
+        {
+          "label": "Soma",
+          "number": "9773"
+        },
+        {
+          "label": "Multiplicação",
+          "number": "951"
+        }
+      ],
+      "source": "https://www.resultadofacil.com.br/resultados-pt-rio-do-dia-2026-12-29-1ao10",
+      "updatedAt": "2026-12-29T16:26:58-03:00",
+      "datetime": "2026-12-29T16:00:00-03:00",
+      "numeros": [
+        "6075",
+        "4601",
+        "4342",
+        "5865",
+        "8890",
+        "6445",
+        "0638",
+        "7046",
+        "5125",
+        "9027"
+      ]
+    },
     {
       "id": "2026-12-29|14:20",
       "date": "2026-12-29",
