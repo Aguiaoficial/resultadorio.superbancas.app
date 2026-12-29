@@ -12,7 +12,7 @@
     "2026-12-23"
   ],
   "timezone": "America/Sao_Paulo",
-  "revision": "cbce71c61dda1239e95d46f2b85d7a125eb039173cf74e6e893aca3bf84b4623",
+  "revision": "9651e1222e9d55c22b1eca0a44d0ee669fafa92d427530670daa825ec5884f63",
   "resultados": [
     {
       "id": "2026-12-29|14:20",
@@ -49,6 +49,36 @@
           "number": "6134",
           "group": 9,
           "animal": "Cobra"
+        },
+        {
+          "position": 6,
+          "number": "2100",
+          "group": 25,
+          "animal": "Vaca"
+        },
+        {
+          "position": 7,
+          "number": "6905",
+          "group": 2,
+          "animal": "Águia"
+        },
+        {
+          "position": 8,
+          "number": "7273",
+          "group": 19,
+          "animal": "Pavão"
+        },
+        {
+          "position": 9,
+          "number": "1486",
+          "group": 22,
+          "animal": "Tigre"
+        },
+        {
+          "position": 10,
+          "number": "9107",
+          "group": 2,
+          "animal": "Águia"
         }
       ],
       "extras": [
@@ -61,15 +91,20 @@
           "number": "139"
         }
       ],
-      "source": "https://www.resultadofacil.com.br/resultados-pt-rio-do-dia-2026-12-29",
-      "updatedAt": "2026-12-29T14:31:59-03:00",
+      "source": "https://www.resultadofacil.com.br/resultados-pt-rio-do-dia-2026-12-29-1ao10",
+      "updatedAt": "2026-12-29T14:36:58-03:00",
       "datetime": "2026-12-29T14:20:00-03:00",
       "numeros": [
         "2671",
         "1924",
         "0078",
         "0536",
-        "6134"
+        "6134",
+        "2100",
+        "6905",
+        "7273",
+        "1486",
+        "9107"
       ]
     },
     {
