@@ -12,8 +12,101 @@
     "2026-12-24"
   ],
   "timezone": "America/Sao_Paulo",
-  "revision": "21ce9b2bd6c97175458270fe668f209572e3d97f4ee4fea1a1cdbd8f4e656bf9",
+  "revision": "a8a45870b9316ddaa3a5a25806a745c1c5ac7593924c2979f034f9011aa8c958",
   "resultados": [
+    {
+      "id": "2026-12-30|16:00",
+      "date": "2026-12-30",
+      "time": "16:00",
+      "name": "PTV",
+      "prizes": [
+        {
+          "position": 1,
+          "number": "6456",
+          "group": 14,
+          "animal": "Gato"
+        },
+        {
+          "position": 2,
+          "number": "1810",
+          "group": 3,
+          "animal": "Burro"
+        },
+        {
+          "position": 3,
+          "number": "3951",
+          "group": 13,
+          "animal": "Galo"
+        },
+        {
+          "position": 4,
+          "number": "5937",
+          "group": 10,
+          "animal": "Coelho"
+        },
+        {
+          "position": 5,
+          "number": "7450",
+          "group": 13,
+          "animal": "Galo"
+        },
+        {
+          "position": 6,
+          "number": "6135",
+          "group": 9,
+          "animal": "Cobra"
+        },
+        {
+          "position": 7,
+          "number": "4899",
+          "group": 25,
+          "animal": "Vaca"
+        },
+        {
+          "position": 8,
+          "number": "5153",
+          "group": 14,
+          "animal": "Gato"
+        },
+        {
+          "position": 9,
+          "number": "6017",
+          "group": 5,
+          "animal": "Cachorro"
+        },
+        {
+          "position": 10,
+          "number": "7808",
+          "group": 2,
+          "animal": "Águia"
+        }
+      ],
+      "extras": [
+        {
+          "label": "Soma",
+          "number": "5604"
+        },
+        {
+          "label": "Multiplicação",
+          "number": "685"
+        }
+      ],
+      "source": "https://www.resultadofacil.com.br/resultados-pt-rio-do-dia-2026-12-30-1ao10",
+      "updatedAt": "2026-12-30T16:26:58-03:00",
+      "datetime": "2026-12-30T16:00:00-03:00",
+      "numeros": [
+        "6456",
+        "1810",
+        "3951",
+        "5937",
+        "7450",
+        "6135",
+        "4899",
+        "5153",
+        "6017",
+        "7808"
+      ]
+    },
     {
       "id": "2026-12-30|14:20",
       "date": "2026-12-30",
