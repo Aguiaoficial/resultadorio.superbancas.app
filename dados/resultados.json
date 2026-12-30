@@ -12,7 +12,7 @@
     "2026-12-24"
   ],
   "timezone": "America/Sao_Paulo",
-  "revision": "761a4111df3894e1cb3439fac89ac60fd9b65ef2982c6ee1a1b9856fc518b8f3",
+  "revision": "afa6aefce1d3668112fb72586c72421330a9a076d093a5e871d0eca282d68ae6",
   "resultados": [
     {
       "id": "2026-12-30|11:20",
@@ -81,18 +81,9 @@
           "animal": "Pavão"
         }
       ],
-      "extras": [
-        {
-          "label": "Soma",
-          "number": "8896"
-        },
-        {
-          "label": "Multiplicação",
-          "number": "664"
-        }
-      ],
+      "extras": [],
       "source": "https://www.resultadofacil.com.br/resultados-pt-rio-do-dia-2026-12-30-1ao10",
-      "updatedAt": "2026-12-30T11:27:00-03:00",
+      "updatedAt": "2026-12-30T13:01:58-03:00",
       "datetime": "2026-12-30T11:20:00-03:00",
       "numeros": [
         "8221",
