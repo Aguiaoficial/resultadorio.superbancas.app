@@ -12,8 +12,101 @@
     "2026-12-23"
   ],
   "timezone": "America/Sao_Paulo",
-  "revision": "a2aea471df37ae3338f9acf8c175995e0477df33f91321caa5f2b350c8514679",
+  "revision": "5881f65ad64dc9766261083595111ae16360f5eb86cdc8b05ec811055a017c08",
   "resultados": [
+    {
+      "id": "2026-12-29|21:20",
+      "date": "2026-12-29",
+      "time": "21:20",
+      "name": "CORUJA",
+      "prizes": [
+        {
+          "position": 1,
+          "number": "0671",
+          "group": 18,
+          "animal": "Porco"
+        },
+        {
+          "position": 2,
+          "number": "5410",
+          "group": 3,
+          "animal": "Burro"
+        },
+        {
+          "position": 3,
+          "number": "7708",
+          "group": 2,
+          "animal": "Águia"
+        },
+        {
+          "position": 4,
+          "number": "7889",
+          "group": 23,
+          "animal": "Urso"
+        },
+        {
+          "position": 5,
+          "number": "0524",
+          "group": 6,
+          "animal": "Cabra"
+        },
+        {
+          "position": 6,
+          "number": "0577",
+          "group": 20,
+          "animal": "Peru"
+        },
+        {
+          "position": 7,
+          "number": "6478",
+          "group": 20,
+          "animal": "Peru"
+        },
+        {
+          "position": 8,
+          "number": "7108",
+          "group": 2,
+          "animal": "Águia"
+        },
+        {
+          "position": 9,
+          "number": "1089",
+          "group": 23,
+          "animal": "Urso"
+        },
+        {
+          "position": 10,
+          "number": "7454",
+          "group": 14,
+          "animal": "Gato"
+        }
+      ],
+      "extras": [
+        {
+          "label": "Soma",
+          "number": "2202"
+        },
+        {
+          "label": "Multiplicação",
+          "number": "630"
+        }
+      ],
+      "source": "https://www.resultadofacil.com.br/resultados-pt-rio-do-dia-2026-12-29-1ao10",
+      "updatedAt": "2026-12-29T21:36:59-03:00",
+      "datetime": "2026-12-29T21:20:00-03:00",
+      "numeros": [
+        "0671",
+        "5410",
+        "7708",
+        "7889",
+        "0524",
+        "0577",
+        "6478",
+        "7108",
+        "1089",
+        "7454"
+      ]
+    },
     {
       "id": "2026-12-29|18:20",
       "date": "2026-12-29",
