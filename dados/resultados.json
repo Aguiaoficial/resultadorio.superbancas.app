@@ -12,7 +12,7 @@
     "2026-12-25"
   ],
   "timezone": "America/Sao_Paulo",
-  "revision": "5ec774767690dd4270b7c9cfda6bf68f614f8a9b7e58d25f4063179e877daf81",
+  "revision": "37eabc6425746956a97fdec32d928dc974e8b9b4cea9fb894de42188882f87d2",
   "resultados": [
     {
       "id": "2026-12-31|09:20",
@@ -81,18 +81,9 @@
           "animal": "Borboleta"
         }
       ],
-      "extras": [
-        {
-          "label": "Soma",
-          "number": "9393"
-        },
-        {
-          "label": "Multiplicação",
-          "number": "097"
-        }
-      ],
+      "extras": [],
       "source": "https://www.resultadofacil.com.br/resultados-pt-rio-do-dia-2026-12-31-1ao10",
-      "updatedAt": "2026-12-31T09:26:58-03:00",
+      "updatedAt": "2026-12-31T10:12:00-03:00",
       "datetime": "2026-12-31T09:20:00-03:00",
       "numeros": [
         "3488",
