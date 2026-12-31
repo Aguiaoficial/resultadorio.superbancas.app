@@ -12,7 +12,7 @@
     "2026-12-25"
   ],
   "timezone": "America/Sao_Paulo",
-  "revision": "77ca6e4f995b1ca6d0ce929b11abde2b471c980d4c87ba20e7417bba43f929d0",
+  "revision": "e3bb277f39faeaed0968e7be9bb8dc48828f42fcc174d838acab40a4c7d8e433",
   "resultados": [
     {
       "id": "2026-12-31|18:20",
@@ -49,6 +49,36 @@
           "number": "1262",
           "group": 16,
           "animal": "Leão"
+        },
+        {
+          "position": 6,
+          "number": "0009",
+          "group": 3,
+          "animal": "Burro"
+        },
+        {
+          "position": 7,
+          "number": "7805",
+          "group": 2,
+          "animal": "Águia"
+        },
+        {
+          "position": 8,
+          "number": "6272",
+          "group": 18,
+          "animal": "Porco"
+        },
+        {
+          "position": 9,
+          "number": "9920",
+          "group": 5,
+          "animal": "Cachorro"
+        },
+        {
+          "position": 10,
+          "number": "6458",
+          "group": 15,
+          "animal": "Jacaré"
         }
       ],
       "extras": [
@@ -61,15 +91,20 @@
           "number": "637"
         }
       ],
-      "source": "https://www.resultadofacil.com.br/resultados-pt-rio-do-dia-2026-12-31",
-      "updatedAt": "2026-12-31T18:26:59-03:00",
+      "source": "https://www.resultadofacil.com.br/resultados-pt-rio-do-dia-2026-12-31-1ao10",
+      "updatedAt": "2026-12-31T18:41:59-03:00",
       "datetime": "2026-12-31T18:20:00-03:00",
       "numeros": [
         "0769",
         "0829",
         "0072",
         "9520",
-        "1262"
+        "1262",
+        "0009",
+        "7805",
+        "6272",
+        "9920",
+        "6458"
       ]
     },
     {
