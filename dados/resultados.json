@@ -12,7 +12,7 @@
     "2026-12-26"
   ],
   "timezone": "America/Sao_Paulo",
-  "revision": "5c0be478763f9086af1afc3d1cca870a115e1d4d821fb8c761a395922af75521",
+  "revision": "f727128bc719e3e1dc3b8a591a54e0ffe0995bea4d1c5f1bbe4cd82c93e25b71",
   "resultados": [
     {
       "id": "2026-12-31|18:20",
@@ -81,18 +81,9 @@
           "animal": "Jacaré"
         }
       ],
-      "extras": [
-        {
-          "label": "Soma",
-          "number": "2452"
-        },
-        {
-          "label": "Multiplicação",
-          "number": "637"
-        }
-      ],
+      "extras": [],
       "source": "https://www.resultadofacil.com.br/resultados-pt-rio-do-dia-2026-12-31-1ao10",
-      "updatedAt": "2026-12-31T18:41:59-03:00",
+      "updatedAt": "2027-01-01T00:35:19-03:00",
       "datetime": "2026-12-31T18:20:00-03:00",
       "numeros": [
         "0769",
