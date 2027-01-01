@@ -1,18 +1,18 @@
 {
   "version": 1,
   "loteria": "PT RIO",
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "dates": [
+    "2027-01-01",
     "2026-12-31",
     "2026-12-30",
     "2026-12-29",
     "2026-12-28",
     "2026-12-27",
-    "2026-12-26",
-    "2026-12-25"
+    "2026-12-26"
   ],
   "timezone": "America/Sao_Paulo",
-  "revision": "e3bb277f39faeaed0968e7be9bb8dc48828f42fcc174d838acab40a4c7d8e433",
+  "revision": "5c0be478763f9086af1afc3d1cca870a115e1d4d821fb8c761a395922af75521",
   "resultados": [
     {
       "id": "2026-12-31|18:20",
