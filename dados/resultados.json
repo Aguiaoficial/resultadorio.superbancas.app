@@ -12,8 +12,101 @@
     "2026-12-27"
   ],
   "timezone": "America/Sao_Paulo",
-  "revision": "a8f32b4bb40334cea214982c9388ed4379ff85ba20bcc5f8a1bc58e2968987ed",
+  "revision": "50a6ae3820450c318802a9190a4c01525730e712dc3343093db4f9ceaa04d805",
   "resultados": [
+    {
+      "id": "2027-01-02|16:00",
+      "date": "2027-01-02",
+      "time": "16:00",
+      "name": "PTV",
+      "prizes": [
+        {
+          "position": 1,
+          "number": "2353",
+          "group": 14,
+          "animal": "Gato"
+        },
+        {
+          "position": 2,
+          "number": "3730",
+          "group": 8,
+          "animal": "Camelo"
+        },
+        {
+          "position": 3,
+          "number": "4570",
+          "group": 18,
+          "animal": "Porco"
+        },
+        {
+          "position": 4,
+          "number": "1696",
+          "group": 24,
+          "animal": "Veado"
+        },
+        {
+          "position": 5,
+          "number": "1003",
+          "group": 1,
+          "animal": "Avestruz"
+        },
+        {
+          "position": 6,
+          "number": "2341",
+          "group": 11,
+          "animal": "Cavalo"
+        },
+        {
+          "position": 7,
+          "number": "3756",
+          "group": 14,
+          "animal": "Gato"
+        },
+        {
+          "position": 8,
+          "number": "5379",
+          "group": 20,
+          "animal": "Peru"
+        },
+        {
+          "position": 9,
+          "number": "3006",
+          "group": 2,
+          "animal": "Águia"
+        },
+        {
+          "position": 10,
+          "number": "7834",
+          "group": 9,
+          "animal": "Cobra"
+        }
+      ],
+      "extras": [
+        {
+          "label": "Soma",
+          "number": "3352"
+        },
+        {
+          "label": "Multiplicação",
+          "number": "776"
+        }
+      ],
+      "source": "https://www.resultadofacil.com.br/resultados-pt-rio-do-dia-2027-01-02-1ao10",
+      "updatedAt": "2027-01-02T16:32:00-03:00",
+      "datetime": "2027-01-02T16:00:00-03:00",
+      "numeros": [
+        "2353",
+        "3730",
+        "4570",
+        "1696",
+        "1003",
+        "2341",
+        "3756",
+        "5379",
+        "3006",
+        "7834"
+      ]
+    },
     {
       "id": "2027-01-02|14:20",
       "date": "2027-01-02",
