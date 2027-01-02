@@ -12,7 +12,7 @@
     "2026-12-27"
   ],
   "timezone": "America/Sao_Paulo",
-  "revision": "0d0d012b92abb20be9d833cf62f95828367a7a4c1c485ff1e8c2df0e01d327f5",
+  "revision": "27a6547488212a1bf6ff85889c0cec7201e468cec62242c43484751533efc4c9",
   "resultados": [
     {
       "id": "2027-01-02|09:20",
@@ -81,9 +81,18 @@
           "animal": "Carneiro"
         }
       ],
-      "extras": [],
+      "extras": [
+        {
+          "label": "Soma",
+          "number": "5621"
+        },
+        {
+          "label": "Multiplicação",
+          "number": "953"
+        }
+      ],
       "source": "https://www.resultadofacil.com.br/resultados-pt-rio-do-dia-2027-01-02-1ao10",
-      "updatedAt": "2027-01-02T10:46:58-03:00",
+      "updatedAt": "2027-01-02T10:51:59-03:00",
       "datetime": "2027-01-02T09:20:00-03:00",
       "numeros": [
         "9694",
