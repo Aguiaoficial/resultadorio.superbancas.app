@@ -12,8 +12,101 @@
     "2026-12-27"
   ],
   "timezone": "America/Sao_Paulo",
-  "revision": "132f4565226b8818c67fa3b91aed4742a92656a87ee46964491bdc59a86d1cba",
+  "revision": "07d5d42c24a91b8ba8e4a48b966e70fc39040b92f5fbad79600dea8515207075",
   "resultados": [
+    {
+      "id": "2027-01-02|09:20",
+      "date": "2027-01-02",
+      "time": "09:20",
+      "name": "PT",
+      "prizes": [
+        {
+          "position": 1,
+          "number": "9694",
+          "group": 24,
+          "animal": "Veado"
+        },
+        {
+          "position": 2,
+          "number": "2471",
+          "group": 18,
+          "animal": "Porco"
+        },
+        {
+          "position": 3,
+          "number": "6094",
+          "group": 24,
+          "animal": "Veado"
+        },
+        {
+          "position": 4,
+          "number": "1247",
+          "group": 12,
+          "animal": "Elefante"
+        },
+        {
+          "position": 5,
+          "number": "6115",
+          "group": 4,
+          "animal": "Borboleta"
+        },
+        {
+          "position": 6,
+          "number": "9261",
+          "group": 16,
+          "animal": "Leão"
+        },
+        {
+          "position": 7,
+          "number": "6402",
+          "group": 1,
+          "animal": "Avestruz"
+        },
+        {
+          "position": 8,
+          "number": "9794",
+          "group": 24,
+          "animal": "Veado"
+        },
+        {
+          "position": 9,
+          "number": "4147",
+          "group": 12,
+          "animal": "Elefante"
+        },
+        {
+          "position": 10,
+          "number": "5225",
+          "group": 7,
+          "animal": "Carneiro"
+        }
+      ],
+      "extras": [
+        {
+          "label": "Soma",
+          "number": "5621"
+        },
+        {
+          "label": "Multiplicação",
+          "number": "953"
+        }
+      ],
+      "source": "https://www.resultadofacil.com.br/resultados-pt-rio-do-dia-2027-01-02-1ao10",
+      "updatedAt": "2027-01-02T09:31:59-03:00",
+      "datetime": "2027-01-02T09:20:00-03:00",
+      "numeros": [
+        "9694",
+        "2471",
+        "6094",
+        "1247",
+        "6115",
+        "9261",
+        "6402",
+        "9794",
+        "4147",
+        "5225"
+      ]
+    },
     {
       "id": "2026-12-31|18:20",
       "date": "2026-12-31",
